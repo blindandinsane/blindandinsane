@@ -1,6 +1,4 @@
 ```
-> I am braindead
+> commie
 > I watch marx x lenin oldman yaoi
-> furry btw
-> I love to crochet
 ```
